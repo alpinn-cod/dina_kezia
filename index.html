@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+
+        .container{
+            width: 400px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            text-align: center;
+        }
+
+        label{
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea, select{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .radio{
+            margin-top: 10px;
+        }
+
+        button{
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Formulir Pendaftaran</h1>
+
+    <form>
+
+        <label>NISN</label>
+        <input type="text" placeholder="Masukkan NISN">
+
+        <label>Nama</label>
+        <input type="text" placeholder="Masukkan Nama">
+
+        <label>Email</label>
+        <input type="email" placeholder="Masukkan Email">
+
+        <label>Password</label>
+        <input type="password" placeholder="Masukkan Password">
+
+        <label>Nomor Handphone</label>
+        <input type="text" placeholder="Masukkan Nomor Handphone">
+
+        <label>Alamat</label>
+        <textarea rows="4"></textarea>
+
+        <label>Upload File</label>
+        <input type="file">
+
+        <div class="radio">
+            <label>Jenis Kelamin</label>
+
+            <input type="radio" name="jk"> Laki-Laki
+            <input type="radio" name="jk"> Perempuan
+        </div>
+
+        <label>Pilih Jenis Kelamin</label>
+        <select>
+            <option>Laki-Laki</option>
+            <option>Perempuan</option>
+        </select>
+
+        <button type="submit">Daftar</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
